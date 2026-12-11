@@ -1,0 +1,23 @@
+{
+ "id": "study-notifications",
+ "name": "Общая библиотека табличек",
+ "version": 1,
+ "lang": "ru",
+ "topics": {
+  "anime": "Аниме",
+  "anime/naruto": "Наруто",
+  "anime/gintama": "Гинтама",
+  "anime/dragon-ball": "Dragon Ball",
+  "anime/bleach": "Bleach",
+  "anime/one-piece": "One Piece",
+  "anime/one-punch-man": "Ванпанчмен",
+  "anime/other": "Аниме без сериала",
+  "facts": "Факты о числах и культуре",
+  "general": "Общее"
+ },
+ "packs": [
+  "anime.json",
+  "facts.json",
+  "general.json"
+ ]
+}
